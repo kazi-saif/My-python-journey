@@ -1,1 +1,1 @@
-# MMy-python-journey
+# My-python-journey
